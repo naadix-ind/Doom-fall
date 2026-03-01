@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zombie Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== START SCREEN ===== -->
+<div id="startScreen">
+    <h1>Tap To Start</h1>
+    <button id="startButton">Start Game</button>
+</div>
+
+<!-- ===== SURFACE SCREEN ===== -->
+<div id="surfaceScreen" style="display:none;">
+    <div id="gameArea">
+        <img id="surfaceBg" src="assets/surface.png" alt="Surface Background">
+        <img id="dome" src="assets/dome.png" alt="Dome">
+        <img id="well" src="assets/well.png" alt="Well">
+        <img id="player" src="assets/player.png" alt="Player">
+    </div>
+</div>
+
+<!-- ===== UNDERGROUND SCREEN ===== -->
+<div id="undergroundScreen" style="display:none;">
+    <div id="undergroundArea">
+        <img id="undergroundBg" src="assets/underground.jpg" alt="Underground Background">
+        <img class="collectible" src="assets/apple-removebg-preview.png" alt="Apple">
+        <img class="collectible" src="assets/stone-removebg-preview.png" alt="Stone">
+        <img class="collectible" src="assets/wood-removebg-preview.png" alt="Wood">
+        <img id="playerUnderground" src="assets/player.png" alt="Player">
+    </div>
+    <button id="returnToSurface">Return to Surface</button>
+</div>
+
+<!-- Moved top bar outside of surface and underground screens -->
+<div id="topBar">
+    <span id="timer">Day Time: 4:00</span>
+    <span id="inventory">Apples: 0 | Stone: 0 | Wood: 0</span>
+</div>
+
+<script src="game.js"></script>
+
+</body>
+</html>
